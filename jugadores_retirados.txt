@@ -1,0 +1,312 @@
+91 - Hong Myung-Bo
+141 - Tsuyoshi Kitazawa
+163 - Shunsuke Nakamura
+231 - Antonis Nikopolidis
+284 - Damien Duff
+321 - Vincenzo Montella
+387 - Mark Hughes
+444 - Nuno Maniche
+557 - Park Ji-Sung
+608 - Raul González
+725 - Roy Keane
+729 - Robbie Keane
+793 - Ryan Giggs
+812 - Gary Neville
+815 - David Beckham
+816 - Paul Scholes
+817 - Michael Owen
+818 - Andy Cole
+820 - Rio Ferdinand
+822 - Steven Gerrard
+824 - Steve McManaman
+826 - Joe Cole
+837 - Rui Costa
+840 - Luis Figo
+852 - Iker Casillas
+853 - Fernando Hierro
+855 - Sergi Barjuan
+857 - Pep Guardiola
+865 - Carles Puyol
+866 - Xavi Hernández
+875 - Marcel Desailly
+877 - Bixente Lizarazu
+878 - Lilian Thuram
+879 - Emmanuel Petit
+880 - Patrick Vieira
+881 - Thierry Henry
+882 - Youri Djorkaeff
+883 - Zinédine Zidane
+884 - Nicolas Anelka
+888 - Claude Makelele
+893 - David Trézéguet
+919 - Jaap Stam
+920 - Frank de Boer
+923 - Edgar Davids
+924 - Phillip Cocu
+925 - Clarence Seedorf
+926 - Patrick Kluivert
+928 - Marc Overmars
+934 - Ronald De Boer
+962 - Francesco Toldo
+963 - Paolo Maldini
+964 - Alessandro Nesta
+965 - Fabio Cannavaro
+967 - Demetrio Albertini
+970 - Francesco Totti
+971 - A. Del Piero
+972 - Filippo Inzaghi
+977 - Hernán Crespo
+978 - Gennaro Gattuso
+979 - Gianluca Zambrotta
+990 - Pavel Nedvěd
+1001 - Tomas Rosický
+1006 - Oliver Kahn
+1010 - Michael Ballack
+1028 - Peter Schmeichel
+1080 - Henrik Larsson
+1096 - Sami Hyypiä
+1102 - Jari Litmanen
+1207 - Ali Daei
+1248 - Siniša Mihajlović
+1255 - Dejan Stanković
+1275 - Cristian Chivu
+1287 - Adrian Mutu
+1310 - Dimitar Berbatov
+1365 - Andriy Shevchenko
+1366 - Bobby Charlton
+1426 - Jürgen Klinsmann
+1474 - Giacinto Facchetti
+1475 - Jay-Jay Okocha
+1476 - Nwankwo Kanu
+1498 - Samuel Eto'o
+1555 - Jorge Campos
+1600 - Iván Córdoba
+1621 - Dida
+1624 - Roberto Carlos
+1625 - Cafu
+1628 - Rivaldo
+1630 - Romário
+1631 - Ronaldinho G.
+1634 - Fernando Morientes
+1653 - Claudio Pizarro
+1674 - Marcelo Salas
+1675 - Iván Zamorano
+1684 - Ole Solskjaer
+1687 - Chilavert
+1695 - Jimmy Hasselbaink
+1718 - Álvaro Recoba
+1732 - Walter Samuel
+1733 - Roberto Ayala
+1735 - Diego Simeone
+1737 - Javier Zanetti
+1738 - Juan Sebastián Verón
+1741 - Gabriel Batistuta
+1745 - Matías Almeyda
+1747 - Pablo Aimar
+1754 - Hidetoshi Nakata
+1770 - Ahn Jung-Hwan
+1881 - Denis Irwin
+1882 - Dwight Yorke
+1892 - Dennis Bergkamp
+1894 - Ashley Cole
+1910 - Eidur Gudjohnsen
+1913 - Jamie Carragher
+1938 - Michael Carrick
+1948 - Frank Lampard
+1957 - Alan Shearer
+1971 - Luis Enrique
+1981 - Guti Hernández
+2040 - George Weah
+2089 - R. van Der Vaart
+2120 - Mark van Bommel
+2128 - Ruud Van Nistelrooy
+2131 - Laurent Blanc
+2137 - Ronaldo
+2138 - Andrea Pirlo
+2155 - Redondo
+2159 - Zvonimir Boban
+2331 - Lothar Matthäus
+2334 - Dunga
+2337 - Gheorghe Hagi
+2339 - Valderrama
+2340 - Rái
+2344 - Roberto Baggio
+2345 - Antonio Cassano
+2349 - Hristo Stoichkov
+2379 - Ronald Koeman
+2380 - Frank Rijkaard
+2387 - Marco van Basten
+2388 - Ruud Gullit
+2397 - Johan Cruijff
+2404 - Franz Beckenbauer
+2405 - K. Rummenigge
+2429 - Socrates
+2430 - Zico
+2453 - Diego Maradona
+2506 - Pepe Reina
+2530 - Daniel Van Buyten
+2533 - Marco Materazzi
+2560 - John Terry
+2579 - Gabriel Heinze
+2674 - Miroslav Klose
+2761 - Christian Vieri
+2808 - Franco Baresi
+2810 - Giuseppe Bergomi
+2827 - Bryan Robson
+2828 - Gary Lineker
+2829 - Kevin Keegan
+2840 - Kenny Dalglish
+2841 - Denis Law
+2843 - Ian Rush
+2920 - Santiago Solari
+2957 - Paolo Di Canio
+3050 - Fabio Grosso
+3191 - Petr Čech
+3214 - Eric Abidal
+3239 - Bebeto
+3497 - Diego Forlán
+3522 - Jermain Defoe
+3577 - Johnny Heitinga
+3579 - Steven Pienaar
+3582 - Robin Van Persie
+3603 - Daniele De Rossi
+3681 - Esteban Cambiasso
+3682 - Martín Demichelis
+3712 - Carlos Tévez
+3758 - Kaka
+3806 - Djibril Cissé
+3958 - Mauro Camoranesi
+3997 - Arjen Robben
+4013 - Patrice Evra
+4071 - Thiago Motta
+4072 - Victor Valdes
+4073 - Andres Iniesta
+4152 - Wayne Rooney
+4193 - Fabricio Coloccini
+4208 - Fernando Torres
+4251 - Xabi Alonso
+4280 - Hakan Sükür
+4347 - Luca Toni
+4522 - Cristiano Ronaldo
+5558 - Didier Drogba
+5577 - Michael Essien
+5578 - Florent Malouda
+5717 - José Bosingwa
+5770 - Vincent Kompany
+5786 - Andrey Arshavin
+6337 - Philipp Lahm
+6408 - Per Mertesacker
+6526 - Lukas Podolski
+6693 - Goran Pandev
+6772 - Diego Milito
+7056 - Javier Mascherano
+7072 - Maicon
+7255 - Maxi Rodríguez
+7444 - David Villa
+7511 - Lionel Messi
+7834 - Emmanuel Adebayor
+7959 - Cesc Fàbregas
+7973 - José Antonio Reyes
+8574 - Hugo Lloris
+8639 - Gerard Piqué
+8851 - Giorgio Chiellini
+8946 - Samir Nasri
+8984 - Asamoah Gyan
+9129 - Franck Ribéry
+9133 - Pepe
+9138 - João Moutinho
+9375 - Santi Cazorla
+9567 - Claudio Bravo
+11055 - Keisuke Honda
+12674 - Koo Ja-Cheol
+15038 - Hulk
+15320 - Shinji Kagawa
+15433 - Maya Yoshida
+15446 - Takashi Inui
+15814 - Yuto Nagatomo
+15893 - Hiroshi Kiyotake
+15965 - Ryota Morioka
+16474 - Wataru Endo
+16728 - Takuma Asano
+16800 - Takumi Minamino
+16851 - Shoya Nakajima
+33237 - David Silva
+34881 - Luis Suárez
+35477 - Edinson Cavani
+35496 - Gareth Bale
+38240 - Mesut Özil
+38261 - Andriy Yarmolenko
+38297 - Willian
+40352 - Neymar Jr
+40407 - Maicon Roque
+42316 - Antoine Griezmann
+42428 - Ronaldo Alves
+42556 - Isco
+43687 - Willian Bigode
+44379 - Kevin De Bruyne
+44383 - Thibaut Courtois
+45023 - Paul Pogba
+45962 - Willian José
+46237 - Willian Arão
+46372 - Willian Farias
+47287 - Harry Kane
+47459 - Romário Guilherme
+54457 - Ronaldo Damus
+54947 - A. Rahman Zico
+54963 - Sin Kakada
+55408 - D. Hulkenberg
+55411 - Pepe Herralde
+55754 - Prince Redondo
+57123 - Mohamed Salah
+58792 - Willian Oliveira
+61327 - Ronaldo Silva
+65334 - Roberto Carlos
+65335 - Romário
+65336 - Lothar Matthäus
+65337 - Ruud Gullit
+65338 - Johan Cruijff
+65339 - Zico
+65341 - Bebeto
+65370 - Diego Simeone
+90361 - Ronaldo Cesar
+103347 - Ronaldo Mendes
+104488 - Ronaldo Henrique
+107027 - Pepe Castaño
+108806 - Willian Popp
+109342 - Romário Baldé
+109566 - Ronaldo
+110562 - Ronaldo Souza
+110762 - Pepelu
+111076 - Claudio Bravo
+112932 - Ronaldo Vieira
+114055 - Osman Kakay
+114269 - Otar Kakabadze
+118024 - Rui Costa
+118887 - Ronaldo Cisneros
+122733 - Ronaldo Tavares
+123749 - Luis Suárez
+126974 - Willian Maranhão
+132972 - Romário Baró
+133204 - Willian Formiga
+133540 - Willian Assmann
+134733 - Pepe Sánchez
+142530 - João Moutinho
+142933 - Zico Bailey
+144296 - Federico Redondo
+144695 - Zico Buurmeester
+144964 - Enrico Pepe
+151239 - Ronaldo Pájaro
+151357 - Willian Machado
+151503 - Willian Ordóñez
+158951 - Santiago Solari
+158964 - Rivaldo Hernández
+159959 - Ronaldo Martínez
+161777 - Ronaldo Kwateh
+161911 - Dida
+166525 - Didac Castellá
+166770 - Ronaldo Henríquez
+167167 - Estêvão Willian
+170907 - Willian Vargas
+171296 - Kakang Rudianto
+171568 - Rivaldo Morais
+174648 - Ronaldo Dejesús
